@@ -48,12 +48,10 @@ by this dataset, we can try to answer questions like?
 ### PT Documentation
 ![Dataset Preview](Images/Graph.png)
 
-### PT Documentation
-![Dataset Preview](Images/Screenshot-1.png)
 
 ## Project Structure
 - Data/ : contains raw dataset files
-- Images/ : contains raw dataset files
+- Images/ : contains Screenshot
 
 
 ---
