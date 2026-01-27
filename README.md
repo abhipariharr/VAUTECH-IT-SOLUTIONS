@@ -53,6 +53,7 @@ by this dataset, we can try to answer questions like?
 
 ## Project Structure
 - Data/ : contains raw dataset files
+- Images/ : contains raw dataset files
 
 
 ---
